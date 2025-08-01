@@ -1,0 +1,63 @@
+.weather-app-container {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    overflow: hidden;
+}
+
+.weather-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.app-title {
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.weather-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    transition: background-image 0.5s ease;
+}
+
+.clear-bg {
+    background-image: linear-gradient(to bottom, #87CEEB, #1E90FF);
+}
+
+.clouds-bg {
+    background-image: linear-gradient(to bottom, #B0C4DE, #778899);
+}
+
+.rain-bg {
+    background-image: linear-gradient(to bottom, #4682B4, #5F9EA0);
+}
+
+.thunderstorm-bg {
+    background-image: linear-gradient(to bottom, #2F4F4F, #696969);
+}
+
+.snow-bg {
+    background-image: linear-gradient(to bottom, #E6E6FA, #ADD8E6);
+}
+
+.default-bg {
+    background-image: linear-gradient(to bottom, #87CEEB, #1E90FF);
+}
